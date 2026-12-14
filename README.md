@@ -34,3 +34,4 @@ Observed result: [status: 200, risk: normal, score: 0.004084, model version: syn
 
 See [ARCHITECTURE.md](ARCHITECTURE.md).
 - Day 1 green run: https://github.com/athebiah-hub/Awlawiya-athebyah/actions/runs/49335863862
+- Day 2 green run: https://github.com/athebiah-hub/Awlawiya-athebyah/actions/runs/49363168235
